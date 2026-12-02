@@ -17,7 +17,7 @@ Ledgers that reconcile. Payouts that refund exactly once. Systems that hold up b
 
 <br>
 
-I build the parts of financial and on-chain products that move money: **Rust services, smart contracts, and the settlement logic between them**. I also study Accounting at the University of Lagos, which is a big part of why I care about ledgers that actually add up.
+I build the parts of financial and on-chain products that move money.
 
 ## Shipped to mainnet
 
