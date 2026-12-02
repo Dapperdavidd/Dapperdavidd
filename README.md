@@ -2,99 +2,117 @@
 
 # Dapper 👾
 
-### Many problems, solved in Rust.
+### Blockchain Software Engineer · Rust backends · Payments & settlement
 
-**Full-stack engineer specializing in Rust backends and financial/Web3 products.**
-
-APIs & data &nbsp;·&nbsp; Web & mobile &nbsp;·&nbsp; Smart contracts & settlement
+Ledgers that reconcile. Payouts that refund exactly once. Systems that hold up beyond the demo.
 
 <br>
 
 [![X](https://img.shields.io/badge/@Dapperdavidd__-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Dapperdavidd_)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/david-adesanya-a9a553323)
 [![Email](https://img.shields.io/badge/Say_Hello-000000?style=for-the-badge&logo=gmail&logoColor=white)](mailto:davidadesanya98@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://dapperdavidd-dap3.vercel.app/)
 
 </div>
 
 <br>
 
-I build financial and on-chain products end to end—from **Rust APIs and PostgreSQL data models** to **mobile interfaces, smart contracts, and settlement flows**. I care about correctness, clear system boundaries, and products that work beyond the demo.
+I build the parts of financial and on-chain products that move money: **Rust services, smart contracts, and the settlement logic between them**. I also study Accounting at the University of Lagos, which is a big part of why I care about ledgers that actually add up.
+
+## Shipped to mainnet
+
+<table>
+<tr>
+<td width="100%">
+<sub>LIVE ON NEAR MAINNET / RUST SMART CONTRACT</sub>
+<h2><a href="https://fliq.cash">Fliq ↗</a></h2>
+<p><strong>Stablecoins in, local money out.</strong></p>
+<p>Fliq turns USDC on NEAR into bank and mobile money payouts. I wrote the vault contract (<code>fliq-vault.near</code>) that holds user funds until a payout succeeds.</p>
+<p><strong>What I built</strong><br>On-chain balance ledger · per-order payout reservations · release on failure · one-time refunds against a verified refund transaction · deposits restricted to Circle's native USDC</p>
+<p><strong>Proof</strong><br>The first mainnet cash-out reached a Nigerian bank account about 40 seconds after Face ID. Reproducible contract builds, contract tests gated in CI, testnet acceptance run, and the mainnet deployment.</p>
+<p><code>Rust</code> <code>near-sdk</code> <code>NEAR</code> <code>USDC</code> <code>CI/CD</code></p>
+<p><a href="https://fliq.cash"><strong>Live app →</strong></a> &nbsp;·&nbsp; <a href="https://nearblocks.io/address/fliq-vault.near"><strong>Contract on NEAR →</strong></a></p>
+</td>
+</tr>
+</table>
 
 ## Selected work
 
 <table>
 <tr>
 <td width="100%">
-<sub>FLAGSHIP / FULL-STACK FINTECH</sub>
-<h2><a href="https://github.com/Dapperdavidd/ferry">Ferry ↗</a></h2>
-<p><strong>Cross-border dollars from your phone, settled in a second.</strong></p>
-<p>Ferry is a native mobile app on Monad. It uses passkeys instead of seed phrases, moves AUSD without making the user hold gas, and settles cash-outs atomically.</p>
-<p><strong>What I built</strong><br>React Native client · NestJS/PostgreSQL API · passkey account flow · gasless transaction relayer · Solidity settlement contract</p>
-<p><strong>Proof</strong><br>Balances, sends, cash-out swaps, and receipts run on Monad testnet and resolve to on-chain transaction hashes.</p>
-<p><code>React Native</code> <code>NestJS</code> <code>PostgreSQL</code> <code>Solidity</code> <code>Monad</code></p>
+<sub>SOLANA / PERPETUAL FUTURES</sub>
+<h3><a href="https://github.com/Dapperdavidd/parallel">Parallel ↗</a></h3>
+<p><strong>Trade emerging-market currencies at the rate people actually use.</strong></p>
+<p>Perpetual futures on 13 currencies (NGN, KES, GHS, ZAR, BRL, INR and more), priced at the street rate instead of the official bank rate.</p>
+<p><strong>Built:</strong> an open street-rate index from exchange order books and P2P desks that drops sources more than 3% off the median and pauses a market instead of quoting with fewer than two live sources, a keeper that pushes readings on-chain, markets and vaults on the Percolator perps engine, and the Next.js trading app.</p>
+<p><strong>Status:</strong> live on Solana devnet with test USDC. Lint, typecheck, tests, and API smoke tests in CI.</p>
+<p><code>TypeScript</code> <code>Solana</code> <code>Percolator</code> <code>Next.js</code> <code>Supabase</code></p>
+<p><a href="https://parallel-navy.vercel.app"><strong>Live demo →</strong></a> &nbsp;·&nbsp; <a href="https://github.com/Dapperdavidd/parallel"><strong>Repository →</strong></a> &nbsp;·&nbsp; <a href="https://github.com/Dapperdavidd/parallel/tree/main/docs"><strong>Docs →</strong></a></p>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<sub>MONAD / CROSS-BORDER PAYMENTS</sub>
+<h3><a href="https://github.com/Dapperdavidd/ferry">Ferry ↗</a></h3>
+<p>Cross-border dollars from your phone. Passkeys instead of seed phrases, AUSD transfers without holding gas, and atomic cash-out settlement.</p>
+<p><strong>Built:</strong> React Native client, NestJS/PostgreSQL payment API, gasless relayer, receipt reconciliation, recipient-bound escrow, and the Solidity settlement contracts.</p>
+<p><code>React Native</code> <code>NestJS</code> <code>PostgreSQL</code> <code>Solidity</code></p>
 <p><a href="https://github.com/Dapperdavidd/ferry"><strong>Repository →</strong></a> &nbsp;·&nbsp; <a href="https://github.com/Dapperdavidd/ferry/blob/main/docs/specs/cross-border-ausd-design.md"><strong>System design →</strong></a></p>
 </td>
-</tr>
-</table>
-
-<table>
-<tr>
 <td width="50%" valign="top">
-<sub>RUST + MOBILE + BASE</sub>
-<h3><a href="https://github.com/Dapperdavidd/Tickereless">Tickerless ↗</a></h3>
-<p>Turns products, brands, and ideas into paths for discovering tokenized equities.</p>
-<p><strong>Built:</strong> company-resolution and authentication APIs, PostgreSQL-backed discovery history, a Flutter client, Base Sepolia contracts, and server-side transaction verification.</p>
-<p><strong>Proof:</strong> deployed API, live testnet contracts, CI, and working Search, Lens, Link, quote, purchase, and portfolio flows.</p>
-<p><code>Rust</code> <code>Flutter</code> <code>PostgreSQL</code> <code>Solidity</code></p>
-<p><a href="https://github.com/Dapperdavidd/Tickereless"><strong>Repository →</strong></a> &nbsp;·&nbsp; <a href="https://github.com/Dapperdavidd/Tickereless/blob/main/deployments/base-sepolia.json"><strong>Testnet deployment →</strong></a></p>
-</td>
-<td width="50%" valign="top">
-<sub>RUST + REACT + POSTGRESQL</sub>
-<h3><a href="https://github.com/Dapperdavidd/noma">NOMA ↗</a></h3>
-<p>A Nigerian real-estate marketplace built as a conventional full-stack product.</p>
-<p><strong>Built:</strong> authentication, full-text property search, listing lifecycle management, inquiries, saved properties, moderation, and agent/admin dashboards.</p>
-<p><strong>Proof:</strong> integration-tested workflows, isolated test data, auditable moderation, cursor pagination, and production container definitions.</p>
+<sub>RUST / FULL PRODUCT, SOLE ENGINEER</sub>
+<h3><a href="https://github.com/Dapperdavidd/Noma">NOMA ↗</a></h3>
+<p>A Nigerian real-estate marketplace for sale, rent, and short-let listings across all 36 states and the FCT.</p>
+<p><strong>Built:</strong> everything, from the PostgreSQL schema and Rust API to the React frontend. Full-text search with cursor pagination, verified agents, secure account flows, signed uploads, and an auditable moderation queue.</p>
 <p><code>Rust</code> <code>Actix Web</code> <code>SQLx</code> <code>PostgreSQL</code> <code>React</code></p>
-<p><a href="https://github.com/Dapperdavidd/noma"><strong>Repository →</strong></a> &nbsp;·&nbsp; <a href="https://github.com/Dapperdavidd/noma/blob/main/docs/architecture.md"><strong>Architecture →</strong></a></p>
+<p><a href="https://github.com/Dapperdavidd/Noma"><strong>Repository →</strong></a> &nbsp;·&nbsp; <a href="https://github.com/Dapperdavidd/Noma/blob/main/docs/architecture.md"><strong>Architecture →</strong></a></p>
 </td>
 </tr>
 </table>
 
-### More systems work
+### More builds
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<sub>AGENTIC PAYMENTS</sub>
-<h3><a href="https://github.com/Dapperdavidd/metriq">Metriq ↗</a></h3>
-<p>Metered spending control for AI agents: capped budgets, real-time payment decisions, a live event-driven ledger, and verifiable receipts.</p>
-<p><code>Solidity</code> <code>TypeScript</code> <code>Noir</code></p>
+<sub>STELLAR / ZK SETTLEMENT</sub>
+<h3><a href="https://github.com/Dapperdavidd/noir-rail">NoirRail ↗</a></h3>
+<p>Shielded settlement for tokenized real-world assets on Stellar. Hidden amounts and positions, with verifiable disclosure for auditors.</p>
+<p><code>Rust no_std</code> <code>Soroban</code> <code>Circom</code> <code>Groth16</code></p>
 </td>
 <td width="50%" valign="top">
-<sub>PRIVATE RWA SETTLEMENT</sub>
-<h3><a href="https://github.com/Dapperdavidd/noir-rail">NoirRail ↗</a></h3>
-<p>Shielded settlement for tokenized real-world assets on Stellar, combining private positions with selective, verifiable disclosure.</p>
-<p><code>Rust</code> <code>Circom</code> <code>Soroban</code> <code>Stellar</code></p>
+<sub>X LAYER / AGENT PAYMENTS</sub>
+<h3><a href="https://github.com/Dapperdavidd/metriq">Metriq ↗</a></h3>
+<p>Spending caps for AI agents. A payment router that declines instead of reverting at the cap, so every cap-out stays on-chain as a receipt.</p>
+<p><code>Solidity</code> <code>Foundry</code> <code>Noir</code> <code>Next.js</code></p>
 </td>
 </tr>
 </table>
 
-## Currently learning in public
+## Building in public
 
+> ### [Rust to Mainnet ↗](https://github.com/Dapperdavidd/Rust-to-Mainnet)
+>
+> A free, open-source series that goes from your first line of code to Solana smart contracts: 160 articles across 9 stages, covering Rust, backend engineering, and blockchain. Stage 1 is in progress.
+>
 > ### [Wallet-API ↗](https://github.com/Dapperdavidd/Wallet-API)
 >
-> Building a wallet API from first principles while going deeper into production Rust and backend engineering.
+> A wallet API I'm building from first principles while going deeper into production Rust.
 >
-> `Actix Web` · `SQLx` · `PostgreSQL` · `Concurrency` · `Testing`
+> `Rust` · `Actix Web` · `SQLx` · `PostgreSQL`
 
-## Across the stack
+## Stack
 
-| Area | Tools I build with |
+| Area | Tools |
 | --- | --- |
-| **Backend & data** | Rust · Actix Web · Tokio · SQLx · PostgreSQL · NestJS |
-| **Product** | TypeScript · React · React Native · Flutter |
-| **On-chain** | Solidity · Soroban · Circom · Noir |
-| **Problems** | Payments · settlement · ledgers · data integrity · applied cryptography |
+| **Core** | Rust · Actix Web · Tokio · SQLx · PostgreSQL · TypeScript |
+| **Blockchain** | NEAR · Solana · Solidity · Foundry · EVM (Base, Monad) · Stellar/Soroban · ZK (Circom, Groth16, Noir) |
+| **Backend & infra** | REST · WebSockets · background jobs · auth/JWT · rate limiting · Docker · CI/CD · NestJS |
+| **Frontend & mobile** | React · Next.js · Tailwind CSS · React Native |
 
 <br>
 
@@ -106,6 +124,6 @@ The rules should be explicit. The data should tell the truth. The system should 
 
 <br>
 
-[**X**](https://x.com/Dapperdavidd_) &nbsp;·&nbsp; [**LinkedIn**](https://www.linkedin.com/in/david-adesanya-a9a553323) &nbsp;·&nbsp; [**Email**](mailto:davidadesanya98@gmail.com) &nbsp;·&nbsp; [**GitHub**](https://github.com/Dapperdavidd)
+[**X**](https://x.com/Dapperdavidd_) &nbsp;·&nbsp; [**LinkedIn**](https://www.linkedin.com/in/david-adesanya-a9a553323) &nbsp;·&nbsp; [**Email**](mailto:davidadesanya98@gmail.com) &nbsp;·&nbsp; [**Portfolio**](https://dapperdavidd-dap3.vercel.app/)
 
 </div>
